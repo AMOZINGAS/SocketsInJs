@@ -1,0 +1,43 @@
+
+
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EmojiManía - Chat en tiempo real</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="chat-app">
+<header>
+<h1>EmojiManía</h1>
+<div id="status">Desconectado</div>
+</header>
+
+
+<section class="login" id="loginSection">
+<input id="nameInput" placeholder="Tu nombre" maxlength="20" />
+<button id="joinBtn">Entrar al chat</button>
+</section>
+
+
+<section class="chat" id="chatSection" hidden>
+<div class="topbar">
+<div id="userCount">Usuarios: 0</div>
+<div id="connectedList"></div>
+</div>
+
+
+<div id="messages" class="messages" aria-live="polite"></div>
+
+
+<form id="sendForm" class="sendForm">
+<input id="textInput" placeholder="Escribe un mensaje o usa un emoji" autocomplete="off" />
+<div class="emoji-picker">
+<button type="button" class="emoji-btn">😀</button>
+<button type="button" class="emoji-btn">🎉</button>
+<button type="button" class="emoji-btn">❤️</button>
+<button type="button" class="emoji-btn">🔥</button>
+</div>
+</html>

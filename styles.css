@@ -1,0 +1,42 @@
+/* Estilos básicos y animaciones */
+:root{
+--bg:#0f1724; --card:#0b1220; --accent:#ffb86b; --muted:#94a3b8;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, Arial;background:linear-gradient(180deg,var(--bg),#071022);color:#e6eef8}
+.chat-app{max-width:900px;margin:24px auto;padding:18px;background:rgba(255,255,255,0.02);border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+header h1{margin:0;font-size:1.4rem}
+#status{font-size:0.9rem;color:var(--muted)}
+.login{display:flex;gap:8px;margin-bottom:12px}
+.login input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+.login button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);cursor:pointer}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.messages{height:360px;overflow:auto;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);display:flex;flex-direction:column;gap:8px}
+.msg{display:inline-block;padding:10px 12px;border-radius:12px;max-width:70%;box-shadow:0 4px 10px rgba(2,6,23,0.6)}
+.msg .meta{font-size:0.75rem;color:var(--muted);margin-bottom:6px}
+.msg.me{align-self:flex-end;background:linear-gradient(135deg,#1f2937,#111827)}
+.msg.other{align-self:flex-start;background:linear-gradient(135deg,#06283d,#083449)}
+.sendForm{display:flex;gap:8px;margin-top:12px}
+.sendForm input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent}
+.sendForm button{padding:10px 12px;border-radius:8px;border:none;background:var(--accent);cursor:pointer}
+.emoji-picker{display:flex;gap:6px;margin-right:6px}
+.emoji-btn{padding:6px;border-radius:8px;border:none;background:rgba(255,255,255,0.03);cursor:pointer;font-size:1.1rem}
+.user-count{font-size:0.9rem}
+.connected-list{font-size:0.8rem;color:var(--muted)}
+
+
+/* Animación de emoji brincando */
+@keyframes jump {
+0%{transform:translateY(0) scale(1)}
+30%{transform:translateY(-30px) scale(1.1)}
+60%{transform:translateY(-10px) scale(1)}
+100%{transform:translateY(0) scale(1)}
+}
+.emoji-animate{
+display:inline-block;animation:jump 1s ease-in-out both;filter:drop-shadow(0 6px 8px rgba(255,184,107,0.12));
+}
+
+
+/* Responsive */
+@media (max-width:640px){.chat-app{margin:8px;padding:12px}.messages{height:52vh}}
